@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Let's Talk with Maks",
-    "slug": "lets_talk_with_maks",
+    "slug": "lets-talk-with-maks",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/logo.png",
@@ -24,6 +24,11 @@
     },
     "web": {
       "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b342b00c-3c30-48da-89de-0e5305ad401c"
+      }
     }
   }
 }
