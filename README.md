@@ -1,3 +1,6 @@
+<img width="591" height="1280" alt="5798487788893180327" src="https://github.com/user-attachments/assets/97a8b3ed-faf9-4b8f-a7fd-1a82ba8383e3" />
+<img width="591" height="1280" alt="5798487788893180333" src="https://github.com/user-attachments/assets/caf961ac-1985-4ea6-8d3a-50c6d1fff1da" />
+<img width="591" height="1280" alt="5798487788893180334" src="https://github.com/user-attachments/assets/a3d33499-2ced-48a0-b22a-b7533dc72f02" />
 <div align="center">
   <img src="./assets/logo.png" alt="Let's Talk with Maks Logo" width="130" />
   <h1>Let's Talk with Maks</h1>
