@@ -1,31 +1,44 @@
-# Let's Talk with Maks (`lets_talk_with_maks`)
+<div align="center">
+  <img src="./assets/logo.png" alt="Let's Talk with Maks Logo" width="130" />
+  <h1>Let's Talk with Maks</h1>
+  <p><strong>Connect. Chat. Share.</strong></p>
+  <p>
+    A real-time cross-platform messaging app built with <strong>React Native (Expo)</strong> and <strong>Supabase</strong>, featuring a custom <strong>Neon Purple & Midnight</strong> theme and packaged as a standalone Android <code>.apk</code>.
+  </p>
+</div>
 
-A real-time cross-platform messaging mobile and web application built with **React Native (Expo)** and **Supabase**, featuring a custom **Neon Purple & Midnight** visual identity, 1-on-1 private direct messaging, group channels, live presence tracking, and cloud media sharing.
+---
 
 ## App Preview
 
-> _(Screenshots coming soon)_
+| Login & Sign Up | Chat List & Online Presence | Real-Time Chat & Media |
+| :---: | :---: | :---: |
+| *Add Login Screenshot* | *Add Chat List Screenshot* | *Add Active Chat Screenshot* |
+
+---
 
 ## Key Features
 
-- **Authentication & Persistent Sessions:** Email/password sign-up and login powered by Supabase Auth with `AsyncStorage` session persistence and automatic user profile creation.
-- **1-on-1 Direct Messages & Group Rooms:** Start private conversations with registered users (enforced via PostgreSQL Row Level Security) or create public group channels.
-- **Real-Time Messaging & Live Previews:** Instant message delivery via PostgreSQL Change Data Capture (`postgres_changes`), with dynamic last-message and attachment previews on the chat list.
-- **Live Presence & Typing Indicators:** Real-time active user counts (`"2 online"`) and low-latency `"is typing..."` header indicators powered by Supabase Realtime Presence and Broadcast channels.
-- **Image & Document Sharing:** Upload gallery photos or documents (`PDF`, `DOCX`, `ZIP`, etc.) to Supabase Storage with inline image thumbnails, an in-app full-screen image viewer, and downloadable file cards.
+- **Authentication & Persistent Sessions:** Email and password sign-up/login powered by Supabase Auth with persistent local sessions.
+- **1-on-1 Direct Messages & Group Channels:** Private conversations protected by PostgreSQL Row Level Security alongside public group rooms.
+- **Real-Time Messaging:** Instant message delivery and live chat list previews powered by Supabase Realtime.
+- **Live Online Presence & Typing Indicators:** Real-time online user counts and live `"is typing..."` status indicators.
+- **Photo & Document Sharing:** Upload images and files (`PDF`, `DOCX`, `ZIP`) to Supabase Storage with full-screen image previews.
+- **Standalone Android App:** Custom icon, splash screen, and installable Android `.apk` (`com.maks.letstalk`) built via Expo EAS.
+
+---
 
 ## Tech Stack
 
-- **Frontend:** React Native, Expo, React Navigation, Expo Vector Icons (`Ionicons`)
-- **Native Media Modules:** `expo-image-picker`, `expo-document-picker`
-- **Backend & Database:** Supabase (PostgreSQL, Row Level Security)
-- **Real-Time Engine:** Supabase Realtime (`postgres_changes`, `presence`, `broadcast`)
-- **Cloud File Storage:** Supabase Storage (`chat-attachments` bucket)
+- **Frontend:** React Native, Expo, React Navigation, Ionicons
+- **Backend & Database:** Supabase (PostgreSQL, Auth, Row Level Security)
+- **Real-Time & Storage:** Supabase Realtime (`postgres_changes`, Presence, Broadcast) & Supabase Storage
+- **Build & Distribution:** Expo Application Services (EAS Build — Android `.apk`)
 
-## Running Locally
+---
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Maks-man-9/lets_talk_with_maks.git](https://github.com/Maks-man-9/lets_talk_with_maks.git)
-   cd lets_talk_with_maks
-   ```
+## Author
+
+**Kidanemariam Sintayehu (Maks)**  
+Software Engineering Student & Full-Stack Developer  
+GitHub: [@Maks-man-9](https://github.com/Maks-man-9)
